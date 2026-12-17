@@ -1,0 +1,46 @@
+<dialog
+  id="lightbox"
+  class="m-auto max-h-[94vh] max-w-[94vw] rounded-lg bg-(--global-bg-color) p-2 backdrop:bg-black/80"
+>
+  <img id="lightbox-img" src="" alt="" class="max-h-[82vh] w-auto" />
+  <div class="flex items-center justify-between gap-4 px-1 pt-2">
+    <p id="lightbox-caption" class="text-sm text-(--global-text-color)"></p>
+    <form method="dialog">
+      <button
+        class="rounded border border-(--global-border-color) px-3 py-1 text-sm text-(--global-text-color)"
+      >
+        Close
+      </button>
+    </form>
+  </div>
+</dialog>
+
+<script>
+  const w = window as Window & { lightboxReady?: boolean };
+  if (!w.lightboxReady) {
+    w.lightboxReady = true;
+    document.addEventListener('click', (e) => {
+      const target = e.target as HTMLElement | null;
+      const dialog = document.getElementById(
+        'lightbox'
+      ) as HTMLDialogElement | null;
+      if (!dialog) return;
+      if (target === dialog) {
+        dialog.close();
+
+        return;
+      }
+      const trigger = target?.closest<HTMLElement>('[data-lightbox-src]');
+      if (!trigger) return;
+      const img = document.getElementById(
+        'lightbox-img'
+      ) as HTMLImageElement | null;
+      const caption = document.getElementById('lightbox-caption');
+      if (!img || !caption) return;
+      img.src = trigger.dataset.lightboxSrc ?? '';
+      img.alt = trigger.dataset.lightboxCaption ?? '';
+      caption.textContent = trigger.dataset.lightboxCaption ?? '';
+      dialog.showModal();
+    });
+  }
+</script>

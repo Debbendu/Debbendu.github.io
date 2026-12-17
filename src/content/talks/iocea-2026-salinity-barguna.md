@@ -3,10 +3,8 @@ title: 'Flood-Induced Salinity Intrusion Risk Assessment in Barguna District, Ba
 date: 2026-09-03
 role: collaborative
 type: 'Poster'
-venue: 'International Online Conference on Earth Science (IOCEA 2026)'
-# To show a picture (poster, slide, or photo), upload it to public/images/talks/
-# and remove the # from the next line, using your file name:
-# image: /images/talks/your-picture.jpg
+venue: '1st International Online Conference on Earth Science (IOCEA 2026), September 2 to 4, 2026'
+image: /images/talks/iocea-2026-salinity-barguna.jpg
 ---
 
-Authors: Hossain, S., **Saha, D.**, Sajib, A. N., & Nandi, A.
+Authors: Sajjad Hossain, **Debbendu Saha**, Abu Naser Sajib, and Aditto Nandi.

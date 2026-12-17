@@ -1,0 +1,27 @@
+---
+import { resolveUrl } from '@utils/url';
+
+export interface Props {
+  src: string;
+  alt: string;
+}
+
+const { src, alt } = Astro.props;
+const full = resolveUrl(src);
+---
+
+<button
+  type="button"
+  class="group block w-full shrink-0 cursor-zoom-in overflow-hidden rounded-md border border-(--global-border-color) bg-(--global-footer-bg-color) sm:w-44"
+  data-lightbox-src={full}
+  data-lightbox-caption={alt}
+  aria-label={`View larger picture: ${alt}`}
+>
+  <img
+    src={full}
+    alt={alt}
+    loading="lazy"
+    decoding="async"
+    class="aspect-[4/3] w-full object-cover object-top transition duration-300 group-hover:scale-[1.04] sm:aspect-[4/5]"
+  />
+</button>
