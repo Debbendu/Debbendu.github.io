@@ -21,6 +21,7 @@ const items = sortByDateDesc(
 
 <ListLayout title={title}>
   {intro && <p class="mb-6 text-(--global-text-color)" set:html={intro} />}
+  <slot />
   <div class="space-y-2">
     {
       items.map((item) => (

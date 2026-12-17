@@ -9,6 +9,20 @@ At NJIT, I build HEC-RAS 2D models to understand urban flooding and to test ways
 
 Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at the **University of Oklahoma** with a 4.00 GPA. My master's research was funded by the **U.S. Army Corps of Engineers (USACE)**. I studied how nature-based solutions, such as vegetation restoration and wetland storage, and upstream flow reductions could lower flood stages along the Neosho River near Miami, Oklahoma. I earned my **B.Sc. in Water Resources Engineering** from the **Bangladesh University of Engineering and Technology (BUET)**.
 
+<section class="not-prose my-6 rounded-xl border-l-4 border-(--global-link-color) bg-(--global-border-color)/20 p-4">
+  <h2 class="text-xl font-bold text-(--global-text-color)">Working with government officials</h2>
+  <p class="mt-2 text-(--global-text-color)">In the Cranford flood study, I represent the NJIT Center for Natural Resources as the Ph.D. student responsible for the hydraulic modeling. I present and discuss the flood model in meetings with the New Jersey Office of Emergency Management (NJOEM), the Cranford mayor, the police and fire departments, township officers, and engineers, and I join site visits to potential flood locations.</p>
+  <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+    <button type="button" class="block cursor-zoom-in overflow-hidden rounded-lg border border-(--global-border-color)" data-lightbox-src="/images/community/cranford-officials-meeting-police-hq.jpg" data-lightbox-caption="Flood study meeting at Cranford Police Headquarters with NJOEM, township officials and engineers, where I represented NJIT for the hydraulic modeling">
+      <img src="/images/community/cranford-officials-meeting-police-hq.jpg" alt="Flood study meeting at Cranford Police Headquarters with NJOEM, township officials and engineers, where I represented NJIT for the hydraulic modeling" loading="lazy" class="aspect-[4/3] w-full object-cover" />
+    </button>
+    <button type="button" class="block cursor-zoom-in overflow-hidden rounded-lg border border-(--global-border-color)" data-lightbox-src="/images/community/cranford-njoem-site-visit-2026-11.jpg" data-lightbox-caption="Site visit with NJOEM officials at potential flood locations in Cranford, NJ (November 2026)">
+      <img src="/images/community/cranford-njoem-site-visit-2026-11.jpg" alt="Site visit with NJOEM officials at potential flood locations in Cranford, NJ (November 2026)" loading="lazy" class="aspect-[4/3] w-full object-cover" />
+    </button>
+  </div>
+  <p class="mt-2 text-sm text-(--global-text-color-light)">Left: meeting at Cranford Police Headquarters. Right: site visit with NJOEM officials, November 2026. Click a photo to enlarge.</p>
+</section>
+
 ## Research interests
 
 - Urban and riverine flood modeling (HEC-RAS 1D and 2D)
