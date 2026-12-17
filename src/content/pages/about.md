@@ -37,7 +37,7 @@ Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at t
 - **M.S., Civil Engineering (Water Resources)**, University of Oklahoma, Norman, OK (Aug 2024 to Aug 2026), GPA 4.00/4.00
 - **B.Sc., Water Resources Engineering**, Bangladesh University of Engineering and Technology, Dhaka (Mar 2018 to May 2023), GPA 3.60/4.00
 - **Higher Secondary Certificate (HSC)**, Murari Chand (MC) College, Sylhet, Bangladesh, GPA 5.00/5.00 (Golden)
-- **Secondary School Certificate (SSC)**, Bangladesh (2015), GPA 5.00/5.00 (Golden)
+- **Secondary School Certificate (SSC)**, Sylhet Government Pilot High School, Sylhet, Bangladesh (2015), GPA 5.00/5.00 (Golden)
 
 <figure class="not-prose my-4">
 <div class="flex flex-wrap gap-3">
