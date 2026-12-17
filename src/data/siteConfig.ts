@@ -171,7 +171,7 @@ export const siteConfig: SiteConfig = {
   title: 'Debbendu Saha',
   titleSeparator: '-',
   description:
-    'Debbendu Saha, Ph.D. student in Environmental Engineering at NJIT. Flood modeling, green infrastructure, and nature-based flood mitigation.',
+    'Debbendu Saha, first-year Ph.D. student in Environmental Engineering at NJIT. Flood modeling, green infrastructure, and nature-based flood mitigation.',
   // Your GitHub Pages address
   url: 'https://debbendu.github.io',
   theme: {
@@ -186,7 +186,7 @@ export const siteConfig: SiteConfig = {
     // Your profile picture: replace public/images/profile.jpg with your own photo (same file name)
     avatar: '/images/profile.jpg',
     name: 'Debbendu Saha',
-    bio: 'Ph.D. Student, Environmental Engineering · Flood Modeling, Green Infrastructure and Nature-Based Flood Mitigation',
+    bio: 'First-Year Ph.D. Student, Environmental Engineering · Flood Modeling, Green Infrastructure and Nature-Based Flood Mitigation',
     location: 'Newark, NJ, USA',
     employer: 'New Jersey Institute of Technology',
     email: 'debbendudip123@gmail.com',

@@ -1,9 +1,9 @@
 ---
 title: About me
-description: Debbendu Saha, Ph.D. student in Environmental Engineering at NJIT, working on flood modeling, green infrastructure, and nature-based flood mitigation.
+description: Debbendu Saha, first-year Ph.D. student in Environmental Engineering at NJIT, working on flood modeling, green infrastructure, and nature-based flood mitigation.
 ---
 
-I am a Ph.D. student in Environmental Engineering at the **New Jersey Institute of Technology (NJIT)**, where I work as a Graduate Research Assistant and Graduate Teaching Assistant. My research focuses on **stormwater management, green infrastructure, and flood mitigation**.
+I am a first-year Ph.D. student in Environmental Engineering at the **New Jersey Institute of Technology (NJIT)**, where I work as a Graduate Research Assistant and Graduate Teaching Assistant. My research focuses on **stormwater management, green infrastructure, and flood mitigation**.
 
 At NJIT, I build HEC-RAS 2D models to understand urban flooding and to test ways to reduce it. I developed a rain-on-grid flood model for Cranford Township, New Jersey, did site visits with township staff, and supported municipal flood mitigation studies with the New Jersey Office of Emergency Management. I also model rain gardens and permeable pavements in Newark, NJ, as part of the NOAA-funded _Building a Climate Ready NJ_ project.
 
