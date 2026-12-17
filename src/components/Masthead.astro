@@ -59,7 +59,7 @@ function isSelected(url: string): boolean {
     }
 
     <nav
-      class="hidden h-full items-center gap-6 md:flex"
+      class="hidden h-full items-center gap-4 xl:flex"
       aria-label="Primary navigation"
     >
       <ul class="flex h-full items-center gap-1 text-sm font-medium">
@@ -72,7 +72,7 @@ function isSelected(url: string): boolean {
                 <a
                   href={resolveUrl(item.url)}
                   class:list={[
-                    'group relative inline-flex h-full items-center px-3.5 text-sm no-underline transition-all duration-150',
+                    'group relative inline-flex h-full items-center px-3 text-sm no-underline transition-all duration-150',
                     selected
                       ? 'font-bold text-(--global-text-color)'
                       : 'font-medium text-(--global-text-color) hover:bg-(--global-footer-bg-color)/50 hover:text-(--global-base-color)',
@@ -120,7 +120,7 @@ function isSelected(url: string): boolean {
       </div>
     </nav>
 
-    <div class="flex items-center gap-2 md:hidden">
+    <div class="flex items-center gap-2 xl:hidden">
       <button
         type="button"
         class="search-trigger-btn inline-flex items-center justify-center rounded-md p-2 text-(--global-text-color) hover:bg-(--global-footer-bg-color) focus:outline-none"
@@ -157,7 +157,7 @@ function isSelected(url: string): boolean {
 
   <div
     id="mobile-menu"
-    class="hidden border-t border-(--global-border-color) bg-(--global-bg-color) px-4 pt-2 pb-4 shadow-md md:hidden"
+    class="hidden border-t border-(--global-border-color) bg-(--global-bg-color) px-4 pt-2 pb-4 shadow-md xl:hidden"
   >
     <ul class="flex flex-col space-y-2">
       {
