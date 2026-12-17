@@ -3,11 +3,11 @@ title: 'Programmatic Hydrologic Modeling Design Workshop (WMS and GSSHA)'
 date: 2025-05-21
 kind: certification
 timeline: 'May 21, 2025'
-venue: 'Hydrologic modeling workshop'
+venue: 'Watershed Modeling System (WMS) and GSSHA workshop, with USACE ERDC Hydrologic and Hydraulic Science and Engineering Technology (HH&C)'
 description: 'Hands-on workshop on WMS and GSSHA hydrologic modeling. 4 PDH.'
-# To show a picture, upload it to public/images/certificates/
-# and remove the # from the next line, using your file name:
-# image: /images/certificates/your-picture.jpg
+image: /images/certificates/wms-gssha-workshop.jpg
 ---
 
 - Workshop on programmatic hydrologic modeling with WMS and GSSHA, 4 professional development hours (PDH).
+
+![Certificate of completion: Programmatic Hydrologic Modeling Design Workshop with WMS and GSSHA, May 21, 2025](/images/certificates/wms-gssha-workshop.jpg)
