@@ -16,9 +16,8 @@ export const navigation: NavItem[] = [
   { title: 'Publications', url: '/publications/' },
   { title: 'Presentations', url: '/talks/' },
   { title: 'Conferences', url: '/conferences/' },
-  { title: 'Community Work', url: '/community/' },
+  { title: 'Community', url: '/community/' },
   { title: 'Certifications', url: '/certifications/' },
-  { title: 'Teaching', url: '/teaching/' },
   { title: 'Gallery', url: '/gallery/' },
   { title: 'CV', url: '/cv/' },
 ];
