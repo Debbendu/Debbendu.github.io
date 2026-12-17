@@ -12,3 +12,4 @@ description: 'Modeled river hydrodynamics and morphology using Delft3D, and asse
 
 - Modeled river hydrodynamics and morphology using Delft3D.
 - Assessed shoreline changes and their impacts on coastal flood dynamics.
+- Took part in a field visit on the Arial Khan and Kumar rivers in Madaripur District, surveying river erosion and collecting information from people who had faced past floods. The work was associated with specialists from Deltares and the Institute of Water Modelling (IWM). It was my first field visit.
