@@ -1,7 +1,7 @@
 ---
 title: Nature-based flood mitigation on the Neosho River, Oklahoma
 date: 2026-04-15
-timeline: 2024 to 2026
+timeline: Aug 2024 to Aug 2026
 venue: University of Oklahoma, funded by the U.S. Army Corps of Engineers
 description: M.S. research using HEC-RAS 1D and synthetic design hydrographs to test how nature-based solutions and upstream flow reductions lower flood stages in Miami, Oklahoma.
 image: /images/projects/ms-thesis-defense.jpg

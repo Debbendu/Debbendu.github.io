@@ -34,8 +34,10 @@ Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at t
 ## Education
 
 - **Ph.D., Environmental Engineering**, New Jersey Institute of Technology, Newark, NJ (Sep 2026 to present)
-- **M.S., Civil Engineering (Water Resources)**, University of Oklahoma, Norman, OK (2026), GPA 4.00/4.00
-- **B.Sc., Water Resources Engineering**, Bangladesh University of Engineering and Technology, Dhaka (May 2023), GPA 3.60/4.00
+- **M.S., Civil Engineering (Water Resources)**, University of Oklahoma, Norman, OK (Aug 2024 to Aug 2026), GPA 4.00/4.00
+- **B.Sc., Water Resources Engineering**, Bangladesh University of Engineering and Technology, Dhaka (Mar 2018 to May 2023), GPA 3.60/4.00
+- **Higher Secondary Certificate (HSC)**, Murari Chand (MC) College, Sylhet, Bangladesh, GPA 5.00/5.00 (Golden)
+- **Secondary School Certificate (SSC)**, Bangladesh (2015), GPA 5.00/5.00 (Golden)
 
 <figure class="not-prose my-4">
 <div class="flex flex-wrap gap-3">
@@ -48,6 +50,15 @@ Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at t
 </div>
   <figcaption class="mt-1 text-sm text-(--global-text-color-light)">M.S. convocation, University of Oklahoma (2026). Click a photo to enlarge.</figcaption>
 </figure>
+
+## Honors and achievements
+
+- Theodore Jackson Graduate Award in Civil Engineering, University of Oklahoma (2025)
+- CEES Engineering Scholarship, University of Oklahoma (2024)
+- Best Presentation Award, HEC-HMS Project, BUET (2023)
+- University Merit Scholarship, BUET (2018 to 2023)
+- General Scholarships in the HSC and SSC examinations
+- Olympiads: Math Olympiad (2014), Physics Olympiad (four times, 2014 to 2017), Science Olympiad (2015), National Astro Olympiad (2017), and Bhasha Protijog by Prothom Alo (2015)
 
 ## Hobbies
 
