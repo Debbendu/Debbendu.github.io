@@ -39,6 +39,8 @@ export const gallerySections = {
 };
 
 export const galleryPhotos: GalleryPhoto[] = [
+  // Pictures in other folders are captioned with their entry's title,
+  // or from the file name.
   {
     file: 'ou-research-showcase-introduction.jpg',
     caption: 'Presenting my M.S. research on Neosho River flooding in Miami, Oklahoma, at the OU departmental research showcase',

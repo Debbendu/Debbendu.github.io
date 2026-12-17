@@ -8,9 +8,11 @@ description: 'Attended the annual conference of Jersey Water Works, a statewide 
 links:
   - label: Conference page
     url: https://www.jerseywaterworks.org/events/annual-conference/2026/
-# To show a picture, upload it to public/images/conferences/
-# and remove the # from the next line, using your file name:
-# image: /images/conferences/your-picture.jpg
+image: /images/conferences/jww-2026-njit-cnr-team.jpg
 ---
 
 - Attended the Jersey Water Works Annual Conference 2026 at NJIT.
+
+![Debbendu Saha with NJIT Center for Natural Resources colleagues at the Jersey Water Works Annual Conference 2026](/images/conferences/jww-2026-njit-cnr-team.jpg)
+
+![Debbendu Saha learning about drone survey equipment at an exhibitor booth, Jersey Water Works Annual Conference 2026](/images/conferences/jww-2026-drone-booth.jpg)

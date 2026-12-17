@@ -5,9 +5,11 @@ kind: community
 timeline: 'Fall 2026 to present'
 venue: 'New Jersey Office of Emergency Management (NJOEM)'
 description: 'Supporting municipal flood mitigation studies with NJOEM across New Jersey townships.'
-# To show a picture, upload it to public/images/community/
-# and remove the # from the next line, using your file name:
-# image: /images/community/your-picture.jpg
+image: /images/community/cranford-njoem-site-visit-2026-11.jpg
 ---
 
 - Supporting municipal flood mitigation studies with the New Jersey Office of Emergency Management in different New Jersey townships.
+
+- November 2026: site visit with NJOEM officials to look at potential flood locations in Cranford.
+
+![Site visit with New Jersey Office of Emergency Management officials at potential flood locations in Cranford, NJ (November 2026)](/images/community/cranford-njoem-site-visit-2026-11.jpg)

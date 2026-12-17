@@ -5,11 +5,13 @@ kind: community
 timeline: 'Fall 2026 to present'
 venue: 'Cranford Township, NJ, with the NJIT Center for Natural Resources'
 description: 'Hydraulic modeling and site visits with township staff, and meetings with municipal officials to discuss flood mitigation.'
-# To show a picture, upload it to public/images/community/
-# and remove the # from the next line, using your file name:
-# image: /images/community/your-picture.jpg
+image: /images/community/cranford-njoem-site-visit-2026-11.jpg
 ---
 
 - Built the HEC-RAS 2D rain-on-grid flood model for Cranford Township on behalf of the NJIT Center for Natural Resources.
 - Went on site visits with township staff to understand flood-prone areas.
 - Took part in several meetings with municipal officials about the flood study. The mayor and the police and fire departments attended.
+
+- November 2026: site visit with NJOEM officials to look at potential flood locations in Cranford.
+
+![Site visit with New Jersey Office of Emergency Management officials at potential flood locations in Cranford, NJ (November 2026)](/images/community/cranford-njoem-site-visit-2026-11.jpg)
