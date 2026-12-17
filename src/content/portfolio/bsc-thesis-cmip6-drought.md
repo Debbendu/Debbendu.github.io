@@ -10,7 +10,7 @@ image: /images/projects/ug-thesis-study-area.jpg
 
 Droughts are common in the northwestern districts of Bangladesh, and they cut rice production there. This thesis looked at how drought in Rajshahi Division may change in the future.
 
-**What I did**
+## What I did
 
 - Collected observed rainfall and temperature for 1964 to 2014 from the Bangladesh Meteorological Department (BMD), and CMIP6 global climate model data.
 - Calculated potential evapotranspiration and the Reconnaissance Drought Index (RDI) with DrinC software, and counted drought events with Python.
@@ -19,7 +19,7 @@ Droughts are common in the northwestern districts of Bangladesh, and they cut ri
 
 ![Methodology](/images/projects/ug-thesis-methodology.jpg)
 
-**Main findings**
+## Main findings
 
 - The method caught the historical drought years correctly, but sometimes underestimated their severity.
 - Droughts happen more often in the 2020s and 2050s than in the base period. The 2080s have fewer droughts, but more severe ones.

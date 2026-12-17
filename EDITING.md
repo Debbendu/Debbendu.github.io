@@ -153,7 +153,7 @@ image: /images/certificates/my-certificate.jpg
 - Any details, like hours or credits.
 ```
 
-Pictures for these go in `public/images/certificates/`, `public/images/conferences/` or `public/images/community/`. Every existing entry already has a line `# image: ...`. Delete the `# ` and put in your file name.
+Pictures for these go in `public/images/certificates/`, `public/images/conferences/` or `public/images/community/`. Every existing entry already has a line `# image: ...`. Delete the `#` and put in your file name.
 
 ## About photos from your iPhone
 
