@@ -194,9 +194,9 @@ export const siteConfig: SiteConfig = {
     // Academic profiles
     googlescholar: 'https://scholar.google.com/citations?user=CD-0YWAAAAAJ',
     researchgate: 'https://www.researchgate.net/profile/Debbendu-Saha-2',
+    linkedin: 'https://www.linkedin.com/in/debbendu-saha-245a121a2/',
     // Add these when you have them (remove the // at the start of the line):
     // orcid: '0000-0000-0000-0000',
-    // linkedin: 'your-linkedin-username',
     // github: 'your-github-username',
   },
   publicationCategories: {
