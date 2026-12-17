@@ -23,6 +23,7 @@ const allTeaching = sortTeaching(await getCollection('teaching'));
             semester={item.data.semester}
             type={item.data.type}
             venue={item.data.venue}
+            image={item.data.image}
           />
         ))
       ) : (

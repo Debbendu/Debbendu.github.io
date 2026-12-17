@@ -35,6 +35,7 @@ export const gallerySections = {
   field: 'Field work and site visits',
   research: 'Research figures and models',
   certificates: 'Certificates',
+  teaching: 'Teaching',
   milestones: 'Milestones',
 };
 

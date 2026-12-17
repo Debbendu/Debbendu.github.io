@@ -8,7 +8,12 @@ import PageLayout from '@layouts/PageLayout.astro';
 
 import type { GalleryPhoto } from '@data/gallery';
 import { galleryPhotos, gallerySections } from '@data/gallery';
-import { getPortfolioUrl, getTalkUrl, resolveUrl } from '@utils/url';
+import {
+  getPortfolioUrl,
+  getTalkUrl,
+  getTeachingUrl,
+  resolveUrl,
+} from '@utils/url';
 
 // Every picture on the site shows here automatically:
 // 1. photos in public/images/gallery/ (captions in src/data/gallery.ts)
@@ -76,6 +81,15 @@ for (const t of talks) {
       href: getTalkUrl(t),
     });
 }
+for (const t of await getCollection('teaching')) {
+  if (t.data.image)
+    add({
+      src: t.data.image,
+      caption: `Teaching: ${t.data.title}`,
+      section: 'teaching',
+      href: getTeachingUrl(t),
+    });
+}
 const portfolio = await getCollection('portfolio');
 for (const p of portfolio) {
   if (p.data.image)
@@ -94,6 +108,7 @@ const folderSection: Record<string, Section> = {
   'images/community': 'community',
   'images/certificates': 'certificates',
   'images/projects': 'research',
+  'images/teaching': 'teaching',
 };
 for (const [folder, section] of Object.entries(folderSection)) {
   for (const src of listDir(folder)) {
