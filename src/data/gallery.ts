@@ -40,6 +40,16 @@ export const gallerySections = {
 
 export const galleryPhotos: GalleryPhoto[] = [
   {
+    file: 'ou-research-showcase-introduction.jpg',
+    caption: 'Presenting my M.S. research on Neosho River flooding in Miami, Oklahoma, at the OU departmental research showcase',
+    section: 'conferences',
+  },
+  {
+    file: 'ou-research-showcase-hec-ras-model.jpg',
+    caption: 'Explaining the HEC-RAS model development for the Neosho River at the OU departmental research showcase',
+    section: 'conferences',
+  },
+  {
     file: 'ou-ms-convocation-2026.jpg',
     caption: 'Receiving my M.S. in Civil Engineering at the University of Oklahoma convocation, 2026',
     section: 'milestones',

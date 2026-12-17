@@ -17,3 +17,9 @@ image: /images/projects/ms-thesis-defense.jpg
 **Thesis committee:** Dr. Kendra Dresback (Chair), Dr. Randall Kolar, and Dr. Tiantian Yang.
 
 ![Debbendu Saha presenting the M.S. thesis defense at the University of Oklahoma](/images/projects/ms-thesis-defense.jpg)
+
+**Departmental research showcase, University of Oklahoma:** I presented this research to faculty and students in my department.
+
+![Presenting my M.S. research on Neosho River flooding in Miami, Oklahoma, at the OU departmental research showcase](/images/gallery/ou-research-showcase-introduction.jpg)
+
+![Explaining the HEC-RAS model development for the Neosho River at the OU departmental research showcase](/images/gallery/ou-research-showcase-hec-ras-model.jpg)
