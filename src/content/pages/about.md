@@ -22,3 +22,7 @@ Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at t
 - **Ph.D., Environmental Engineering**, New Jersey Institute of Technology, Newark, NJ (Sep 2026 to present)
 - **M.S., Civil Engineering (Water Resources)**, University of Oklahoma, Norman, OK (2026), GPA 4.00/4.00
 - **B.Sc., Water Resources Engineering**, Bangladesh University of Engineering and Technology, Dhaka (May 2023), GPA 3.60/4.00
+
+## Hobbies
+
+Outside of research, I enjoy watching sports, playing cricket, soccer, and tennis, traveling, and dancing.
