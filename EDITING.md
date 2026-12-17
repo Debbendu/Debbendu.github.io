@@ -25,9 +25,9 @@ File: `src/content/pages/about.md`
 Edit the text with the pencil icon. Some formatting you can use:
 
 - `**bold text**` gives **bold text**
-- `*italic text*` gives *italic text*
-- A line starting with `- ` becomes a bullet point
-- A line starting with `## ` becomes a heading
+- `*italic text*` gives _italic text_
+- A line starting with `-` becomes a bullet point
+- A line starting with `##` becomes a heading
 
 The short line under your name in the left sidebar is in `src/data/siteConfig.ts`, on the line that starts with `bio:`.
 
@@ -53,6 +53,7 @@ Folder: `src/content/talks/`
 ---
 title: 'Title of Your Presentation'
 date: 2027-12-15
+role: collaborative
 type: 'Oral presentation'
 venue: 'AGU Annual Meeting 2027, San Francisco, CA'
 image: /images/talks/agu-2027-poster.jpg
@@ -66,6 +67,7 @@ Authors: **Saha, D.**, Coauthor, A., & Coauthor, B.
 One or two sentences about what you presented.
 ```
 
+- `role: collaborative` puts it under "Collaborative presentations" (you are a coauthor). Leave the `role` line out for your own presentations.
 - `type` can be `'Oral presentation'`, `'Poster'`, `'Online poster'`, or anything you like.
 - Don't have a picture yet? Delete the `image:` line.
 - Don't have a link? Delete the `links:` line and the two lines under it.
@@ -93,7 +95,7 @@ A short summary of the paper in plain words.
 - `category` is `journals` for a journal article and `conferences` for a proceedings paper.
 - Write only the DOI itself after `doi:` (the part that starts with `10.`). The site makes the DOI button for you.
 
-**Updating the Sherpur paper when it is published:** open `src/content/publications/flood-susceptibility-sherpur.md`. Find the line `# doi: 10.xxxx/xxxxx`, delete the `# ` at the start, and put in the real DOI. Also change "Under review (minor revision)" in the `citation:` line to the volume and page details.
+**Updating the Sherpur paper when it is published:** open `src/content/publications/flood-susceptibility-sherpur.md`. Find the line `# doi: 10.xxxx/xxxxx`, delete the `#` at the start, and put in the real DOI. Also change "Under review (minor revision)" in the `citation:` line to the volume and page details.
 
 ## 5. Add photos to the Gallery
 
@@ -124,7 +126,34 @@ Folder: `src/content/portfolio/`
 
 1. Upload the picture into `public/images/projects/`.
 2. Open the project file, for example `cranford-flood-model.md`.
-3. Find the line `# image: /images/projects/your-picture.jpg`. Delete the `# ` at the start and put in your file name.
+3. Find the line `# image: /images/projects/your-picture.jpg`. Delete the `#` at the start and put in your file name.
+
+## 7. Add a conference, certificate, or community activity
+
+These all live in the same folder: `src/content/portfolio/`. The `kind:` line decides which page they show on:
+
+- `kind: conference` shows on **Conferences**
+- `kind: certification` shows on **Certifications**
+- `kind: community` shows on **Community Work**
+- `kind: research` shows on **Research**
+
+Example (a new certificate). Create `src/content/portfolio/cert-fe-exam.md` and paste:
+
+```markdown
+---
+title: 'Name of the Certificate or Course'
+date: 2027-01-20
+kind: certification
+timeline: 'January 2027'
+venue: 'Organization that gave it'
+description: 'One line about it.'
+image: /images/certificates/my-certificate.jpg
+---
+
+- Any details, like hours or credits.
+```
+
+Pictures for these go in `public/images/certificates/`, `public/images/conferences/` or `public/images/community/`. Every existing entry already has a line `# image: ...`. Delete the `# ` and put in your file name.
 
 ## About photos from your iPhone
 

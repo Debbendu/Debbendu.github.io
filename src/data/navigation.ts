@@ -12,9 +12,12 @@ export interface NavItem {
 }
 
 export const navigation: NavItem[] = [
-  { title: 'Research Projects', url: '/portfolio/' },
+  { title: 'Research', url: '/portfolio/' },
   { title: 'Publications', url: '/publications/' },
   { title: 'Presentations', url: '/talks/' },
+  { title: 'Conferences', url: '/conferences/' },
+  { title: 'Community Work', url: '/community/' },
+  { title: 'Certifications', url: '/certifications/' },
   { title: 'Teaching', url: '/teaching/' },
   { title: 'Gallery', url: '/gallery/' },
   { title: 'CV', url: '/cv/' },

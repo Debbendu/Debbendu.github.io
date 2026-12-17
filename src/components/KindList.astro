@@ -1,0 +1,40 @@
+---
+import { getCollection } from 'astro:content';
+
+import ListLayout from '@layouts/ListLayout.astro';
+import PortfolioCard from '@components/PortfolioCard.astro';
+
+import { sortByDateDesc } from '@utils/date';
+import { getPortfolioUrl } from '@utils/url';
+
+export interface Props {
+  kind: 'research' | 'community' | 'conference' | 'certification';
+  title: string;
+  intro?: string;
+}
+
+const { kind, title, intro } = Astro.props;
+const items = sortByDateDesc(
+  await getCollection('portfolio', ({ data }) => data.kind === kind)
+);
+---
+
+<ListLayout title={title}>
+  {intro && <p class="mb-6 text-(--global-text-color)" set:html={intro} />}
+  <div class="space-y-2">
+    {
+      items.map((item) => (
+        <PortfolioCard
+          title={item.data.title}
+          url={getPortfolioUrl(item)}
+          description={item.data.description}
+          date={item.data.date}
+          timeline={item.data.timeline}
+          venue={item.data.venue}
+          image={item.data.image}
+          links={item.data.links}
+        />
+      ))
+    }
+  </div>
+</ListLayout>

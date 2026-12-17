@@ -8,30 +8,47 @@ import { sortByDateDesc } from '@utils/date';
 import { getTalkUrl } from '@utils/url';
 
 const allTalks = sortByDateDesc(await getCollection('talks'));
+const groups = [
+  {
+    title: 'My conference presentations',
+    intro: 'Research I presented as first author.',
+    talks: allTalks.filter((t) => t.data.role === 'own'),
+  },
+  {
+    title: 'Collaborative presentations',
+    intro:
+      'Work I contributed to as a coauthor with researchers in the United States and Bangladesh.',
+    talks: allTalks.filter((t) => t.data.role === 'collaborative'),
+  },
+].filter((g) => g.talks.length > 0);
 ---
 
 <ListLayout title="Conference Presentations">
-  <div class="space-y-2">
-    {
-      allTalks.length > 0 ? (
-        allTalks.map((talk) => (
-          <TalkCard
-            title={talk.data.title}
-            url={getTalkUrl(talk)}
-            description={talk.data.description}
-            date={talk.data.date}
-            type={talk.data.type}
-            venue={talk.data.venue}
-            image={talk.data.image}
-            slidesUrl={talk.data.slides_url}
-            links={talk.data.links}
-          />
-        ))
-      ) : (
-        <p class="text-sm text-(--global-text-color-light)">
-          No talks or presentations published yet.
+  {
+    groups.map((group) => (
+      <section class="mb-10">
+        <h2 class="mb-1 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)">
+          {group.title}
+        </h2>
+        <p class="mb-4 text-sm text-(--global-text-color-light)">
+          {group.intro}
         </p>
-      )
-    }
-  </div>
+        <div class="space-y-2">
+          {group.talks.map((talk) => (
+            <TalkCard
+              title={talk.data.title}
+              url={getTalkUrl(talk)}
+              description={talk.data.description}
+              date={talk.data.date}
+              type={talk.data.type}
+              venue={talk.data.venue}
+              image={talk.data.image}
+              slidesUrl={talk.data.slides_url}
+              links={talk.data.links}
+            />
+          ))}
+        </div>
+      </section>
+    ))
+  }
 </ListLayout>

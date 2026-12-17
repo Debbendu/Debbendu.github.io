@@ -76,6 +76,8 @@ export const talkSchema = datedContentSchema
     venue: z.string().trim().optional(),
     slides_url: z.string().trim().optional(),
     links: linksSchema,
+    /** 'own' = my presentation, 'collaborative' = I am a coauthor */
+    role: z.enum(['own', 'collaborative']).default('own'),
   })
   .extend(layoutSchema.shape);
 
@@ -96,6 +98,10 @@ export const portfolioSchema = datedContentSchema
     slides_url: z.string().trim().optional(),
     code_url: z.string().trim().optional(),
     links: linksSchema,
+    /** Which page this entry shows on */
+    kind: z
+      .enum(['research', 'community', 'conference', 'certification'])
+      .default('research'),
   })
   .extend(layoutSchema.shape);
 
