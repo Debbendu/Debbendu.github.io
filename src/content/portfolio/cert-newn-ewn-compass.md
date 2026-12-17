@@ -5,9 +5,9 @@ kind: certification
 timeline: 'May 21, 2026'
 venue: 'USACE Engineering With Nature (N-EWN) webinar'
 description: 'Webinar on putting natural and nature-based features into practice. 1 PDH.'
-# To show a picture, upload it to public/images/certificates/
-# and remove the # from the next line, using your file name:
-# image: /images/certificates/your-picture.jpg
+image: /images/certificates/newn-ewn-compass.jpg
 ---
 
 - Network for Engineering With Nature (N-EWN) webinar, 1 professional development hour (PDH).
+
+![Certificate of participation: EWN Compass webinar, Network for Engineering With Nature](/images/certificates/newn-ewn-compass.jpg)

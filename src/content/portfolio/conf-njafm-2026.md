@@ -9,6 +9,6 @@ image: /images/conferences/njafm-2026.jpg
 ---
 
 - Attended the annual conference of the New Jersey Association for Floodplain Management.
-- Earned continuing education certificates, including Floodplain Management Basic Training and Digital Innovation in Floodplain Management. See [Certifications](/certifications/).
+- Earned four continuing education certificates: Floodplain Management Basic Training, Digital Innovation in Floodplain Management (Track 3), Modeling and Map Implementation (Track 1), and Climate Driven Flood Risk (Track 6). See [Certifications](/certifications/).
 
 ![Debbendu Saha with fellow attendees at the NJAFM 2026 Annual Conference, Atlantic City, NJ](/images/conferences/njafm-2026.jpg)
