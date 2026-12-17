@@ -10,3 +10,5 @@ links:
 ---
 
 A comparison of Landsat-8, Sentinel-2, and MODIS satellite data for mapping vegetation cover in Dhaka City. Sentinel-2 reached 89.4 to 92.6% accuracy, Landsat-8 reached 81.2 to 84.7%, and MODIS about 86.4%, checked against manually digitized Google Earth data. Presented at ICCESD 2024, held February 7 to 9, 2024, at KUET, Khulna, Bangladesh. I was the corresponding author.
+
+Listed as D.S. Dip (Debbendu Saha Dip) in the proceedings.
