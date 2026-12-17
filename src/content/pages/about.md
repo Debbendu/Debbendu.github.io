@@ -23,6 +23,18 @@ Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at t
 - **M.S., Civil Engineering (Water Resources)**, University of Oklahoma, Norman, OK (2026), GPA 4.00/4.00
 - **B.Sc., Water Resources Engineering**, Bangladesh University of Engineering and Technology, Dhaka (May 2023), GPA 3.60/4.00
 
+<figure class="not-prose my-4">
+<div class="flex flex-wrap gap-3">
+  <button type="button" class="block cursor-zoom-in" data-lightbox-src="/images/gallery/ou-ms-convocation-2026.jpg" data-lightbox-caption="Receiving my M.S. in Civil Engineering at the University of Oklahoma convocation, 2026">
+    <img src="/images/gallery/ou-ms-convocation-2026.jpg" alt="Receiving my M.S. in Civil Engineering at the University of Oklahoma convocation, 2026" loading="lazy" class="h-48 w-auto rounded-lg border border-(--global-border-color) object-cover sm:h-56" />
+  </button>
+  <button type="button" class="block cursor-zoom-in" data-lightbox-src="/images/gallery/ou-ms-convocation-2026-seal.jpg" data-lightbox-caption="At the University of Oklahoma convocation, Class of 2026">
+    <img src="/images/gallery/ou-ms-convocation-2026-seal.jpg" alt="At the University of Oklahoma convocation, Class of 2026" loading="lazy" class="h-48 w-auto rounded-lg border border-(--global-border-color) object-cover sm:h-56" />
+  </button>
+</div>
+  <figcaption class="mt-1 text-sm text-(--global-text-color-light)">M.S. convocation, University of Oklahoma (2026). Click a photo to enlarge.</figcaption>
+</figure>
+
 ## Hobbies
 
 Outside of research, I enjoy watching sports, playing cricket, soccer, and tennis, traveling, and dancing.

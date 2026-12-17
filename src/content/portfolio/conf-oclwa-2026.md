@@ -4,10 +4,12 @@ date: 2026-04-15
 kind: conference
 timeline: 'April 2026'
 venue: 'Oklahoma Clean Lakes and Watersheds Association'
-description: 'Presented my M.S. research on downstream flood reduction.'
-# To show a picture, upload it to public/images/conferences/
-# and remove the # from the next line, using your file name:
-# image: /images/conferences/your-picture.jpg
+description: 'Gave an oral presentation of my M.S. research on downstream flood reduction along the Neosho River.'
+image: /images/conferences/oclwa-2026-banner.jpg
 ---
 
-- [Downstream Flood Reduction Analysis Based on Design Hydrographs Using the UPO-GAMMA-ERR Mathematical Model and HEC-RAS 1D](/talks/oclwa-2026-downstream-flood-reduction/) (first author)
+- [Quantifying Downstream Water Level Reduction from Upstream Inflow Attenuation: A Study of Magnitude-Adaptive Design Flood Hydrographs along the Neosho River near Miami, Oklahoma](/talks/oclwa-2026-downstream-flood-reduction/) (oral presentation, first author)
+
+![Debbendu Saha beside the OCLWA banner at the 2026 Annual Conference](/images/conferences/oclwa-2026-banner.jpg)
+
+![Debbendu Saha presenting at the OCLWA 2026 Annual Conference](/images/talks/oclwa-2026-presenting.jpg)

@@ -4,9 +4,7 @@ date: 2026-04-15
 timeline: 2024 to 2026
 venue: University of Oklahoma, funded by the U.S. Army Corps of Engineers
 description: M.S. research using HEC-RAS 1D and synthetic design hydrographs to test how nature-based solutions and upstream flow reductions lower flood stages in Miami, Oklahoma.
-# To show a picture (map, model screenshot, or photo), upload it to public/images/projects/
-# and remove the # from the next line, using your file name:
-# image: /images/projects/your-picture.jpg
+image: /images/projects/ms-thesis-defense.jpg
 ---
 
 - Applied the data-driven UPO-Gamma-ERR method to observed flood hydrographs to generate synthetic design hydrographs for multiple return periods, and used them in HEC-RAS 1D to measure how upstream flow reductions affect flood stages in Miami, Oklahoma.
@@ -15,3 +13,7 @@ description: M.S. research using HEC-RAS 1D and synthetic design hydrographs to 
 - Compared MRMS gauge-corrected and GPM IMERG V07 satellite precipitation estimates for the May 2019 flood in the Neosho River watershed.
 
 **Thesis:** Application of 1D HEC-RAS to Investigate Nature-Based Infrastructures (NBI) for Flood Mitigation along the Neosho River near Miami, Oklahoma.
+
+**Thesis committee:** Dr. Kendra Dresback (Chair), Dr. Randall Kolar, and Dr. Tiantian Yang.
+
+![Debbendu Saha presenting the M.S. thesis defense at the University of Oklahoma](/images/projects/ms-thesis-defense.jpg)

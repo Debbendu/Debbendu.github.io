@@ -2,41 +2,121 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { getCollection } from 'astro:content';
+
 import PageLayout from '@layouts/PageLayout.astro';
 
 import type { GalleryPhoto } from '@data/gallery';
 import { galleryPhotos, gallerySections } from '@data/gallery';
-import { resolveUrl } from '@utils/url';
+import { getPortfolioUrl, getTalkUrl, resolveUrl } from '@utils/url';
 
-const folder = path.join(process.cwd(), 'public', 'images', 'gallery');
+// Every picture on the site shows here automatically:
+// 1. photos in public/images/gallery/ (captions in src/data/gallery.ts)
+// 2. the picture of every entry (presentations, research, conferences,
+//    community, certifications), captioned with the entry's title
+// 3. any other picture in the site's image folders (e.g. extra slides)
 const imagePattern = /\.(jpe?g|png|webp|gif)$/i;
-const filesOnDisk = fs.existsSync(folder)
-  ? fs
-      .readdirSync(folder)
-      .filter((f) => imagePattern.test(f))
-      .sort()
-  : [];
+const publicDir = path.join(process.cwd(), 'public');
+const listDir = (rel: string) => {
+  const dir = path.join(publicDir, rel);
+  return fs.existsSync(dir)
+    ? fs
+        .readdirSync(dir)
+        .filter((f) => imagePattern.test(f))
+        .sort()
+        .map((f) => `/${rel}/${f}`)
+    : [];
+};
 
-const listed = new Set(galleryPhotos.map((p) => p.file));
-const extras = filesOnDisk
-  .filter((f) => !listed.has(f))
-  .map((f) => ({
-    file: f,
-    caption: f.replace(imagePattern, '').replace(/[-_]+/g, ' '),
-  }));
+type Section = keyof typeof gallerySections;
+interface Photo {
+  src: string;
+  caption: string;
+  section: Section;
+  href?: string;
+}
+const photos: Photo[] = [];
+const seen = new Set<string>();
+const add = (photo: Photo) => {
+  if (seen.has(photo.src)) return;
+  seen.add(photo.src);
+  photos.push(photo);
+};
 
-const groups: { title: string; photos: { file: string; caption: string }[] }[] =
-  [
-    ...Object.entries(gallerySections).map(([key, title]) => ({
-      title,
-      photos: galleryPhotos.filter(
-        (p: GalleryPhoto) => p.section === key && filesOnDisk.includes(p.file)
-      ),
-    })),
-    { title: 'More photos', photos: extras },
-  ].filter((g) => g.photos.length > 0);
+// 1. Gallery folder
+const galleryFiles = listDir('images/gallery');
+const listed = new Map(galleryPhotos.map((p: GalleryPhoto) => [p.file, p]));
+for (const src of galleryFiles) {
+  const file = src.split('/').pop() ?? '';
+  const info = listed.get(file);
+  add({
+    src,
+    caption:
+      info?.caption ?? file.replace(imagePattern, '').replace(/[-_]+/g, ' '),
+    section: info?.section ?? 'conferences',
+  });
+}
 
-const src = (file: string) => resolveUrl(`/images/gallery/${file}`);
+// 2. Entry pictures
+const kindSection: Record<string, Section> = {
+  research: 'research',
+  conference: 'conferences',
+  community: 'community',
+  certification: 'certificates',
+};
+const talks = (await getCollection('talks')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+for (const t of talks) {
+  if (t.data.image)
+    add({
+      src: t.data.image,
+      caption: t.data.title,
+      section: 'conferences',
+      href: getTalkUrl(t),
+    });
+}
+const portfolio = await getCollection('portfolio');
+for (const p of portfolio) {
+  if (p.data.image)
+    add({
+      src: p.data.image,
+      caption: p.data.title,
+      section: kindSection[p.data.kind] ?? 'research',
+      href: getPortfolioUrl(p),
+    });
+}
+
+// 3. Any other picture in the image folders
+const folderSection: Record<string, Section> = {
+  'images/talks': 'conferences',
+  'images/conferences': 'conferences',
+  'images/community': 'community',
+  'images/certificates': 'certificates',
+  'images/projects': 'research',
+};
+for (const [folder, section] of Object.entries(folderSection)) {
+  for (const src of listDir(folder)) {
+    const file = src.split('/').pop() ?? '';
+    add({
+      src,
+      caption: file
+        .replace(imagePattern, '')
+        .replace(/^ug-/, 'Undergraduate research: ')
+        .replace(/[-_]+/g, ' '),
+      section,
+    });
+  }
+}
+
+const groups = Object.entries(gallerySections)
+  .map(([key, title]) => ({
+    title,
+    photos: photos.filter((p) => p.section === key),
+  }))
+  .filter((g) => g.photos.length > 0);
+
+const src = (file: string) => resolveUrl(file);
 ---
 
 <PageLayout
@@ -66,11 +146,11 @@ const src = (file: string) => resolveUrl(`/images/gallery/${file}`);
               <button
                 type="button"
                 class="gallery-open block w-full cursor-zoom-in"
-                data-src={src(photo.file)}
+                data-src={src(photo.src)}
                 data-caption={photo.caption}
               >
                 <img
-                  src={src(photo.file)}
+                  src={src(photo.src)}
                   alt={photo.caption}
                   loading="lazy"
                   decoding="async"
@@ -78,7 +158,13 @@ const src = (file: string) => resolveUrl(`/images/gallery/${file}`);
                 />
               </button>
               <figcaption class="px-3 py-2 text-sm text-(--global-text-color)">
-                {photo.caption}
+                {photo.href ? (
+                  <a href={photo.href} class="hover:underline">
+                    {photo.caption}
+                  </a>
+                ) : (
+                  photo.caption
+                )}
               </figcaption>
             </figure>
           ))}

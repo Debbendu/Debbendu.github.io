@@ -14,7 +14,10 @@
  *     section: 'conferences',
  *   },
  *
- * Sections: 'conferences', 'community', 'field', 'research'
+ * Sections: 'conferences', 'community', 'field', 'research', 'certificates'
+ *
+ * Pictures you add to an entry (image: in a presentation, project,
+ * conference, community or certification file) also show here on their own.
  */
 
 export interface GalleryPhoto {
@@ -31,8 +34,20 @@ export const gallerySections = {
   community: 'Working with communities and agencies',
   field: 'Field work and site visits',
   research: 'Research figures and models',
+  certificates: 'Certificates',
+  milestones: 'Milestones',
 };
 
 export const galleryPhotos: GalleryPhoto[] = [
+  {
+    file: 'ou-ms-convocation-2026.jpg',
+    caption: 'Receiving my M.S. in Civil Engineering at the University of Oklahoma convocation, 2026',
+    section: 'milestones',
+  },
+  {
+    file: 'ou-ms-convocation-2026-seal.jpg',
+    caption: 'At the University of Oklahoma convocation, Class of 2026',
+    section: 'milestones',
+  },
   // Add your photos here (see the example at the top of this file)
 ];
