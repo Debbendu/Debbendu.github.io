@@ -3,6 +3,9 @@ title: 'Multi-Index Drought Projections Under CMIP6 Scenarios in Northwestern Ba
 date: 2026-09-04
 type: 'Poster'
 venue: 'International Online Conference on Earth Science (IOCEA 2026)'
+# To show a picture (poster, slide, or photo), upload it to public/images/talks/
+# and remove the # from the next line, using your file name:
+# image: /images/talks/your-picture.jpg
 ---
 
 Authors: Abid, A. H., & **Saha, D.**

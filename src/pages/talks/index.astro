@@ -10,7 +10,7 @@ import { getTalkUrl } from '@utils/url';
 const allTalks = sortByDateDesc(await getCollection('talks'));
 ---
 
-<ListLayout title="Talks and Presentations">
+<ListLayout title="Conference Presentations">
   <div class="space-y-2">
     {
       allTalks.length > 0 ? (
@@ -22,6 +22,9 @@ const allTalks = sortByDateDesc(await getCollection('talks'));
             date={talk.data.date}
             type={talk.data.type}
             venue={talk.data.venue}
+            image={talk.data.image}
+            slidesUrl={talk.data.slides_url}
+            links={talk.data.links}
           />
         ))
       ) : (

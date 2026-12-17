@@ -34,6 +34,11 @@ export const datedContentSchema = baseContentSchema.extend({
   date: z.coerce.date(),
 });
 
+/** Extra link buttons, e.g. [{ label: 'Abstract', url: 'https://...' }] */
+const linksSchema = z
+  .array(z.object({ label: z.string().trim(), url: z.string().trim() }))
+  .default([]);
+
 /** Layout and presentation options positioned at the end of frontmatter */
 export const layoutSchema = z.object({
   author_profile: z.boolean().default(true),
@@ -60,6 +65,8 @@ export const publicationSchema = datedContentSchema
     slides_url: z.string().trim().optional(),
     code_url: z.string().trim().optional(),
     bibtex: z.string().trim().optional(),
+    doi: z.string().trim().optional(),
+    links: linksSchema,
   })
   .extend(layoutSchema.shape);
 
@@ -68,6 +75,7 @@ export const talkSchema = datedContentSchema
     type: z.string().trim().optional(),
     venue: z.string().trim().optional(),
     slides_url: z.string().trim().optional(),
+    links: linksSchema,
   })
   .extend(layoutSchema.shape);
 
@@ -87,6 +95,7 @@ export const portfolioSchema = datedContentSchema
     pdf_url: z.string().trim().optional(),
     slides_url: z.string().trim().optional(),
     code_url: z.string().trim().optional(),
+    links: linksSchema,
   })
   .extend(layoutSchema.shape);
 

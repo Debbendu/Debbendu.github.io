@@ -15,6 +15,8 @@ export interface Props {
   slidesUrl?: string;
   codeUrl?: string;
   bibtex?: string;
+  doi?: string;
+  links?: { label: string; url: string }[];
 }
 
 const {
@@ -28,6 +30,8 @@ const {
   slidesUrl,
   codeUrl,
   bibtex,
+  doi,
+  links,
 } = Astro.props;
 
 const formattedYear = formatYear(date);
@@ -78,6 +82,8 @@ const formattedYear = formatYear(date);
       slidesUrl={slidesUrl}
       codeUrl={codeUrl}
       bibtex={bibtex}
+      doi={doi}
+      links={links}
     />
   </article>
 </div>

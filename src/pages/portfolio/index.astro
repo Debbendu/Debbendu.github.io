@@ -10,7 +10,7 @@ import { getPortfolioUrl } from '@utils/url';
 const allPortfolio = sortByDateDesc(await getCollection('portfolio'));
 ---
 
-<ListLayout title="Portfolio">
+<ListLayout title="Research Projects">
   <div class="space-y-2">
     {
       allPortfolio.length > 0 ? (
@@ -23,6 +23,7 @@ const allPortfolio = sortByDateDesc(await getCollection('portfolio'));
             timeline={item.data.timeline}
             venue={item.data.venue}
             image={item.data.image}
+            links={item.data.links}
           />
         ))
       ) : (

@@ -10,6 +10,8 @@ export interface Props {
   slidesUrl?: string;
   codeUrl?: string;
   bibtex?: string;
+  doi?: string;
+  links?: { label: string; url: string }[];
   id?: string;
 }
 
@@ -18,6 +20,8 @@ const {
   slidesUrl,
   codeUrl,
   bibtex,
+  doi,
+  links = [],
   // Content-derived so builds are reproducible
   id = createHash('sha1')
     .update(bibtex ?? '')
@@ -25,13 +29,50 @@ const {
     .slice(0, 8),
 } = Astro.props;
 
-const hasBadges = Boolean(pdfUrl || slidesUrl || codeUrl || bibtex);
+const doiUrl = doi
+  ? doi.startsWith('http')
+    ? doi
+    : `https://doi.org/${doi}`
+  : undefined;
+const hasBadges = Boolean(
+  pdfUrl || slidesUrl || codeUrl || bibtex || doiUrl || links.length > 0
+);
 ---
 
 {
   hasBadges && (
     <div class="action-badges-container mt-3">
       <div class="flex flex-wrap items-center gap-2">
+        {doiUrl && (
+          <a
+            href={doiUrl}
+            target="_blank"
+            rel="noopener"
+            class="inline-flex items-center gap-1.5 rounded-md border border-(--global-border-color) bg-(--global-bg-color) px-2.5 py-1 text-xs leading-none font-medium text-(--global-text-color) shadow-xs transition hover:border-(--global-link-color) hover:text-(--global-link-color) hover:no-underline"
+          >
+            <Icon
+              name="academicons:doi"
+              class="h-3.5 w-3.5 shrink-0 text-amber-600"
+            />
+            <span class="leading-none">DOI</span>
+          </a>
+        )}
+
+        {links.map((link) => (
+          <a
+            href={resolveUrl(link.url)}
+            target="_blank"
+            rel="noopener"
+            class="inline-flex items-center gap-1.5 rounded-md border border-(--global-border-color) bg-(--global-bg-color) px-2.5 py-1 text-xs leading-none font-medium text-(--global-text-color) shadow-xs transition hover:border-(--global-link-color) hover:text-(--global-link-color) hover:no-underline"
+          >
+            <Icon
+              name="fa6-solid:arrow-up-right-from-square"
+              class="h-3 w-3 shrink-0"
+            />
+            <span class="leading-none">{link.label}</span>
+          </a>
+        ))}
+
         {pdfUrl && (
           <a
             href={resolveUrl(pdfUrl)}

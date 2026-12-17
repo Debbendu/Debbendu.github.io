@@ -1,0 +1,38 @@
+/**
+ * Photo Gallery
+ *
+ * HOW TO ADD A PHOTO
+ * 1. Upload the photo into the folder public/images/gallery/
+ *    Tip: give it a descriptive name, e.g. AGU-2026-oral-presentation.jpg
+ * 2. That's it. Any photo in that folder shows up on the Gallery page
+ *    under "More photos", with a caption made from the file name.
+ *
+ * To give a photo a proper caption and section, add it to the list below:
+ *   {
+ *     file: 'AGU-2026-oral-presentation.jpg',
+ *     caption: 'Presenting flash flood susceptibility work at AGU 2026',
+ *     section: 'conferences',
+ *   },
+ *
+ * Sections: 'conferences', 'community', 'field', 'research'
+ */
+
+export interface GalleryPhoto {
+  /** File name inside public/images/gallery/ */
+  file: string;
+  /** Text shown under the photo */
+  caption: string;
+  /** Which section the photo goes in */
+  section: keyof typeof gallerySections;
+}
+
+export const gallerySections = {
+  conferences: 'Conferences and presentations',
+  community: 'Working with communities and agencies',
+  field: 'Field work and site visits',
+  research: 'Research figures and models',
+};
+
+export const galleryPhotos: GalleryPhoto[] = [
+  // Add your photos here (see the example at the top of this file)
+];

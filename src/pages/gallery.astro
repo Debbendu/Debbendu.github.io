@@ -1,0 +1,137 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+
+import PageLayout from '@layouts/PageLayout.astro';
+
+import type { GalleryPhoto } from '@data/gallery';
+import { galleryPhotos, gallerySections } from '@data/gallery';
+import { resolveUrl } from '@utils/url';
+
+const folder = path.join(process.cwd(), 'public', 'images', 'gallery');
+const imagePattern = /\.(jpe?g|png|webp|gif)$/i;
+const filesOnDisk = fs.existsSync(folder)
+  ? fs
+      .readdirSync(folder)
+      .filter((f) => imagePattern.test(f))
+      .sort()
+  : [];
+
+const listed = new Set(galleryPhotos.map((p) => p.file));
+const extras = filesOnDisk
+  .filter((f) => !listed.has(f))
+  .map((f) => ({
+    file: f,
+    caption: f.replace(imagePattern, '').replace(/[-_]+/g, ' '),
+  }));
+
+const groups: { title: string; photos: { file: string; caption: string }[] }[] =
+  [
+    ...Object.entries(gallerySections).map(([key, title]) => ({
+      title,
+      photos: galleryPhotos.filter(
+        (p: GalleryPhoto) => p.section === key && filesOnDisk.includes(p.file)
+      ),
+    })),
+    { title: 'More photos', photos: extras },
+  ].filter((g) => g.photos.length > 0);
+
+const src = (file: string) => resolveUrl(`/images/gallery/${file}`);
+---
+
+<PageLayout
+  title="Gallery"
+  description="Photos from conferences, presentations, community meetings, and field work"
+>
+  <p>
+    Photos from my conferences and presentations, meetings with communities and
+    agencies, field work, and research.
+  </p>
+
+  {
+    groups.length === 0 && (
+      <p class="text-(--global-text-color-light)">Photos are coming soon.</p>
+    )
+  }
+
+  {
+    groups.map((group) => (
+      <section class="not-prose mt-8">
+        <h2 class="mb-4 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)">
+          {group.title}
+        </h2>
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {group.photos.map((photo) => (
+            <figure class="overflow-hidden rounded-lg border border-(--global-border-color) bg-(--global-bg-color)">
+              <button
+                type="button"
+                class="gallery-open block w-full cursor-zoom-in"
+                data-src={src(photo.file)}
+                data-caption={photo.caption}
+              >
+                <img
+                  src={src(photo.file)}
+                  alt={photo.caption}
+                  loading="lazy"
+                  decoding="async"
+                  class="aspect-[4/3] w-full object-cover transition hover:scale-[1.03]"
+                />
+              </button>
+              <figcaption class="px-3 py-2 text-sm text-(--global-text-color)">
+                {photo.caption}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+
+  <dialog
+    id="gallery-dialog"
+    class="m-auto max-h-[92vh] max-w-[94vw] rounded-lg bg-(--global-bg-color) p-2 backdrop:bg-black/80"
+  >
+    <img id="gallery-dialog-img" src="" alt="" class="max-h-[80vh] w-auto" />
+    <div class="flex items-center justify-between gap-4 px-1 pt-2">
+      <p id="gallery-dialog-caption" class="text-sm text-(--global-text-color)">
+      </p>
+      <form method="dialog">
+        <button
+          class="rounded border border-(--global-border-color) px-3 py-1 text-sm text-(--global-text-color)"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+  </dialog>
+</PageLayout>
+
+<script>
+  function setupGallery() {
+    const dialog = document.getElementById(
+      'gallery-dialog'
+    ) as HTMLDialogElement | null;
+    const img = document.getElementById(
+      'gallery-dialog-img'
+    ) as HTMLImageElement | null;
+    const caption = document.getElementById('gallery-dialog-caption');
+    if (!dialog || !img || !caption) return;
+
+    document
+      .querySelectorAll<HTMLButtonElement>('.gallery-open')
+      .forEach((b) => {
+        b.addEventListener('click', () => {
+          img.src = b.dataset.src ?? '';
+          img.alt = b.dataset.caption ?? '';
+          caption.textContent = b.dataset.caption ?? '';
+          dialog.showModal();
+        });
+      });
+
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+  }
+
+  document.addEventListener('astro:page-load', setupGallery);
+</script>
