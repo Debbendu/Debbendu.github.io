@@ -1,0 +1,8 @@
+---
+title: 'Multi-Index Drought Projections Under CMIP6 Scenarios in Northwestern Bangladesh: A Dual-Scale Model Screening and Explainable Machine Learning Approach'
+date: 2026-09-04
+type: 'Poster'
+venue: 'International Online Conference on Earth Science (IOCEA 2026)'
+---
+
+Authors: Abid, A. H., & **Saha, D.**

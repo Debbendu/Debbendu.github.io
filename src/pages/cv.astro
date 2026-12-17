@@ -1,0 +1,286 @@
+---
+import { getCollection } from 'astro:content';
+
+import PageLayout from '@layouts/PageLayout.astro';
+
+import { siteConfig } from '@data/siteConfig';
+import { sortByDateDesc, sortTeaching } from '@utils/date';
+import { parseInline } from '@utils/marked';
+import { buildProfilePageSchema } from '@utils/seo';
+import {
+  getPublicationUrl as getPubUrl,
+  getSiteUrls,
+  getTalkUrl,
+  getTeachingUrl,
+} from '@utils/url';
+
+const publications = sortByDateDesc(await getCollection('publications'));
+const talks = sortByDateDesc(await getCollection('talks'));
+const teaching = sortTeaching(await getCollection('teaching'));
+
+const { siteBase, canonicalUrl } = getSiteUrls(Astro.url, Astro.site);
+
+const profilePageSchema = buildProfilePageSchema(
+  canonicalUrl,
+  siteBase,
+  'Curriculum Vitae',
+  'Curriculum Vitae of ' + siteConfig.author.name
+);
+---
+
+<PageLayout
+  title="CV"
+  description={`Curriculum Vitae of ${siteConfig.author.name}`}
+  schemaNodes={[profilePageSchema]}
+  ogType="profile"
+>
+  <div class="cv-content space-y-8">
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Education
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>
+          <strong>Ph.D., Environmental Engineering</strong>, New Jersey
+          Institute of Technology, Newark, NJ (Sep 2026 to present). Research
+          focus: stormwater management, green infrastructure, and flood
+          mitigation.
+        </li>
+        <li>
+          <strong>M.S., Civil Engineering (Water Resources)</strong>, University
+          of Oklahoma, Norman, OK (2026). GPA 4.00/4.00. Thesis: Application of
+          1D HEC-RAS to Investigate Nature-Based Infrastructures (NBI) for Flood
+          Mitigation along the Neosho River near Miami, Oklahoma.
+        </li>
+        <li>
+          <strong>B.Sc., Water Resources Engineering</strong>, Bangladesh
+          University of Engineering and Technology (BUET), Dhaka (May 2023). GPA
+          3.60/4.00.
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Research and teaching experience
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>
+          <strong>Graduate Research Assistant</strong>, NJIT (Sep 2026 to
+          present). Urban flood modeling and green infrastructure in New Jersey.
+        </li>
+        <li>
+          <strong>Graduate Teaching Assistant</strong>, NJIT (Sep 2026 to
+          present). Concrete Materials Lab and Environmental Chemistry Lab.
+        </li>
+        <li>
+          <strong>Graduate Research Assistant</strong>, University of Oklahoma
+          (2024 to 2026). USACE-funded research on nature-based flood
+          mitigation, Neosho River.
+        </li>
+        <li>
+          <strong>Research Assistant</strong>, Institute of Water and Flood
+          Management, BUET (Dec 2023 to Apr 2024). Delft3D river and coastal
+          modeling.
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Journal manuscripts in preparation
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>
+          Evaluating Nature-Based Solutions for Flood Mitigation along the
+          Neosho River Using HEC-RAS 1D
+        </li>
+        <li>
+          Using UPO-Gamma-ERR Synthetic Hydrographs and HEC-RAS 1D to Assess How
+          Reducing Inflow Volume Mitigates Flooding in Miami, Oklahoma
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Publications
+      </h2>
+      <ul class="list-disc space-y-4 pl-5 text-(--global-text-color)">
+        {
+          publications.map((pub) => (
+            <li>
+              <a
+                href={getPubUrl(pub)}
+                class="font-semibold text-(--global-link-color) hover:underline"
+                set:html={parseInline(pub.data.title)}
+              />
+              {pub.data.citation && (
+                <p
+                  class="mt-0.5 text-sm text-(--global-text-color-light)"
+                  set:html={parseInline(pub.data.citation)}
+                />
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Conference presentations
+      </h2>
+      <ul class="list-disc space-y-4 pl-5 text-(--global-text-color)">
+        {
+          talks.map((talk) => (
+            <li>
+              <a
+                href={getTalkUrl(talk)}
+                class="font-semibold text-(--global-link-color) hover:underline"
+                set:html={parseInline(talk.data.title)}
+              />
+              {(talk.data.type || talk.data.venue) && (
+                <p class="mt-0.5 text-sm text-(--global-text-color-light)">
+                  {talk.data.type && talk.data.venue
+                    ? `${talk.data.type} at ${talk.data.venue}`
+                    : talk.data.type || talk.data.venue}
+                </p>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Teaching
+      </h2>
+      <ul class="list-disc space-y-4 pl-5 text-(--global-text-color)">
+        {
+          teaching.map((item) => (
+            <li>
+              <a
+                href={getTeachingUrl(item)}
+                class="font-semibold text-(--global-link-color) hover:underline"
+                set:html={parseInline(item.data.title)}
+              />
+              {(item.data.type || item.data.venue || item.data.year) && (
+                <p class="mt-0.5 text-sm text-(--global-text-color-light)">
+                  {item.data.type ? `${item.data.type}, ` : ''}
+                  {item.data.venue ? <em>{item.data.venue}</em> : ''}
+                  {item.data.year ? `, ${item.data.year}` : ''}
+                </p>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Service and leadership
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>Currently signed in to 43 different slack teams</li>
+      </ul>
+    </section>
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Technical skills
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>
+          <strong>Water resources models:</strong> HEC-RAS 1D/2D, HEC-HMS, Delft3D,
+          EPA SWMM, GSSHA, WMS, MODFLOW
+        </li>
+        <li>
+          <strong>Programming:</strong> Python (NumPy, pandas, GeoPandas), R, MATLAB
+        </li>
+        <li><strong>Machine learning:</strong> scikit-learn, PyTorch</li>
+        <li>
+          <strong>Geospatial analysis:</strong> ArcGIS, QGIS, LiDAR terrain processing,
+          HDF and NetCDF files
+        </li>
+        <li>
+          <strong>Research software:</strong> built an application to process simulation
+          results from HEC-RAS 2D
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Professional training and certificates
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>
+          New Jersey Association for Floodplain Management (NJAFM) 2026 Annual
+          Conference, Atlantic City, NJ (Oct 2026). Certificates including
+          Floodplain Management Basic Training and Digital Innovation in
+          Floodplain Management.
+        </li>
+        <li>
+          Hydraulic Modeling with HEC-RAS, course by UNESCO and the USACE
+          Hydrologic Engineering Center (Jun 2026)
+        </li>
+        <li>
+          Design and Finance of Reef and Wetland Solutions, USACE Engineering
+          With Nature (N-EWN) webinar, 1 PDH (Jun 2026)
+        </li>
+        <li>
+          EWN Compass: Implementation Toolbox for Natural and Nature-Based
+          Features, USACE Engineering With Nature (N-EWN) webinar, 1 PDH (May
+          2026)
+        </li>
+        <li>
+          Programmatic Hydrologic Modeling Design Workshop (WMS and GSSHA), 4
+          PDH (May 2025)
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Professional memberships
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>American Society of Civil Engineers (ASCE), Member (M.ASCE)</li>
+        <li>New Jersey Association for Floodplain Management (NJAFM)</li>
+      </ul>
+    </section>
+    <section>
+      <h2
+        class="mb-3 border-b border-(--global-border-color) pb-1 text-xl font-bold text-(--global-text-color)"
+      >
+        Honors and awards
+      </h2>
+      <ul class="list-disc space-y-1.5 pl-5 text-(--global-text-color)">
+        <li>
+          Theodore Jackson Graduate Award in Civil Engineering, University of
+          Oklahoma (2025)
+        </li>
+        <li>CEES Engineering Scholarship, University of Oklahoma (2024)</li>
+        <li>Best Presentation Award, HEC-HMS Project, BUET (2023)</li>
+        <li>University Merit Scholarship, BUET (2018 to 2023)</li>
+      </ul>
+    </section>
+  </div>
+</PageLayout>
