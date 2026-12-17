@@ -11,3 +11,7 @@ description: 'Continuing education track on digital tools in floodplain manageme
 ---
 
 - Earned at the NJAFM 2026 Annual Conference in Atlantic City, NJ.
+
+Earned at the [NJAFM 2026 Annual Conference](/portfolio/conf-njafm-2026/).
+
+![Debbendu Saha with fellow attendees at the NJAFM 2026 Annual Conference, Atlantic City, NJ](/images/conferences/njafm-2026.jpg)

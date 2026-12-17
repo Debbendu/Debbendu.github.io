@@ -12,3 +12,7 @@ description: '6 CFM continuing education credits and 6 NJ PE professional develo
 
 - Earned at the NJAFM 2026 Annual Conference in Atlantic City, NJ.
 - 6 CFM continuing education credits (CEC) and 6 New Jersey PE professional development hours (PDH).
+
+Earned at the [NJAFM 2026 Annual Conference](/portfolio/conf-njafm-2026/).
+
+![Debbendu Saha with fellow attendees at the NJAFM 2026 Annual Conference, Atlantic City, NJ](/images/conferences/njafm-2026.jpg)
