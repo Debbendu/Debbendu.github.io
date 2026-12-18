@@ -80,11 +80,41 @@ Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at t
 
 ## Education
 
-- **Ph.D., Environmental Engineering**, New Jersey Institute of Technology, Newark, NJ (Sep 2026 to present)
-- **M.S., Civil Engineering (Water Resources)**, University of Oklahoma, Norman, OK (Aug 2024 to Aug 2026), GPA 4.00/4.00
-- **B.Sc., Water Resources Engineering**, Bangladesh University of Engineering and Technology, Dhaka (Mar 2018 to May 2023), GPA 3.60/4.00
-- **Higher Secondary Certificate (HSC)**, Murari Chand (MC) College, Sylhet, Bangladesh, GPA 5.00/5.00 (Golden)
-- **Secondary School Certificate (SSC)**, Sylhet Government Pilot High School, Sylhet, Bangladesh (2015), GPA 5.00/5.00 (Golden)
+<div class="not-prose my-4">
+  <div class="hidden sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b-2 border-(--global-border-color) pb-2 text-xs font-semibold uppercase tracking-wide text-(--global-text-color-light)">
+    <span>Degree</span><span>Institution</span><span>Dates</span><span>Result</span>
+  </div>
+  <div class="sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b border-(--global-border-color) py-4 last:border-b-0">
+    <p class="font-semibold text-(--global-text-color)">Ph.D., Environmental Engineering</p>
+    <p class="mt-1 text-(--global-text-color) sm:mt-0">New Jersey Institute of Technology (NJIT), Newark, NJ</p>
+    <p class="mt-1 text-sm text-(--global-text-color-light) sm:mt-0 sm:text-base">Sep 2026 to present</p>
+    <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">In progress</p>
+  </div>
+  <div class="sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b border-(--global-border-color) py-4 last:border-b-0">
+    <p class="font-semibold text-(--global-text-color)">M.S., Civil Engineering (Water Resources)</p>
+    <p class="mt-1 text-(--global-text-color) sm:mt-0">University of Oklahoma, Norman, OK</p>
+    <p class="mt-1 text-sm text-(--global-text-color-light) sm:mt-0 sm:text-base">Aug 2024 to Aug 2026</p>
+    <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">GPA 4.00 / 4.00</p>
+  </div>
+  <div class="sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b border-(--global-border-color) py-4 last:border-b-0">
+    <p class="font-semibold text-(--global-text-color)">B.Sc., Water Resources Engineering</p>
+    <p class="mt-1 text-(--global-text-color) sm:mt-0">Bangladesh University of Engineering and Technology (BUET), Dhaka</p>
+    <p class="mt-1 text-sm text-(--global-text-color-light) sm:mt-0 sm:text-base">Mar 2018 to May 2023</p>
+    <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">GPA 3.60 / 4.00</p>
+  </div>
+  <div class="sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b border-(--global-border-color) py-4 last:border-b-0">
+    <p class="font-semibold text-(--global-text-color)">Higher Secondary Certificate (HSC)</p>
+    <p class="mt-1 text-(--global-text-color) sm:mt-0">Murari Chand (MC) College, Sylhet, Bangladesh</p>
+    <p class="hidden sm:block">&nbsp;</p>
+    <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">GPA 5.00 / 5.00 (Golden)</p>
+  </div>
+  <div class="sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b border-(--global-border-color) py-4 last:border-b-0">
+    <p class="font-semibold text-(--global-text-color)">Secondary School Certificate (SSC)</p>
+    <p class="mt-1 text-(--global-text-color) sm:mt-0">Sylhet Government Pilot High School, Sylhet, Bangladesh</p>
+    <p class="mt-1 text-sm text-(--global-text-color-light) sm:mt-0 sm:text-base">2015</p>
+    <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">GPA 5.00 / 5.00 (Golden)</p>
+  </div>
+</div>
 
 <figure class="not-prose my-4">
 <div class="flex flex-wrap gap-3">
