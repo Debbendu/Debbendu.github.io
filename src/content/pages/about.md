@@ -9,7 +9,7 @@ I am a first-year Ph.D. student in Environmental Engineering at the **New Jersey
 
 For my M.S. at the **University of Oklahoma**, funded by the **U.S. Army Corps of Engineers (USACE)**, I built, calibrated, and validated a HEC-RAS 1D model of the Neosho River. Using synthetic flood hydrographs made only from streamflow data, I showed how much inflow volume must be reduced to lower flood stages near Miami, Oklahoma, for floods of different return periods.
 
-Before that, I worked as a Research Assistant at the **Institute of Water and Flood Management (IWFM), BUET**, where I learned coastal modeling. It all began with my B.Sc. in Water Resources Engineering at **BUET**, where I found my path toward working on floods and their mitigation.
+Before that, I worked as a Research Assistant at the **Institute of Water and Flood Management (IWFM), BUET**, where I learned coastal modeling. It all began with my B.Sc. in Water Resources Engineering at **BUET**, where my [thesis](/portfolio/bsc-thesis-cmip6-drought/) used CMIP6 climate data and the Reconnaissance Drought Index to project future droughts in Rajshahi Division, and where I found my path toward working on floods and their mitigation.
 
 ## Education
 
@@ -24,13 +24,13 @@ Before that, I worked as a Research Assistant at the **Institute of Water and Fl
     <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">In progress</p>
   </div>
   <div class="sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b border-(--global-border-color) py-4 last:border-b-0">
-    <p class="font-semibold text-(--global-text-color)">M.S., Civil Engineering (Water Resources)</p>
+    <div><p class="font-semibold text-(--global-text-color)">M.S., Civil Engineering (Water Resources)</p><p class="mt-1 text-sm text-(--global-text-color-light)"><a href="/portfolio/neosho-river-nbs/" class="text-(--global-link-color) hover:underline">Thesis: Application of 1D HEC-RAS to Investigate Nature-Based Infrastructures (NBI) for Flood Mitigation along the Neosho River near Miami, Oklahoma</a></p></div>
     <p class="mt-1 text-(--global-text-color) sm:mt-0">University of Oklahoma, Norman, OK</p>
     <p class="mt-1 text-sm text-(--global-text-color-light) sm:mt-0 sm:text-base">Aug 2024 to Aug 2026</p>
     <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">GPA 4.00 / 4.00</p>
   </div>
   <div class="sm:grid sm:grid-cols-[1.3fr_1.7fr_1.2fr_1fr] sm:gap-6 border-b border-(--global-border-color) py-4 last:border-b-0">
-    <p class="font-semibold text-(--global-text-color)">B.Sc., Water Resources Engineering</p>
+    <div><p class="font-semibold text-(--global-text-color)">B.Sc., Water Resources Engineering</p><p class="mt-1 text-sm text-(--global-text-color-light)"><a href="/portfolio/bsc-thesis-cmip6-drought/" class="text-(--global-link-color) hover:underline">Thesis: Analyzing Future Drought Conditions in Rajshahi Division of Bangladesh from CMIP6 Data by Reconnaissance Drought Index (RDI) Using DrinC Software</a></p></div>
     <p class="mt-1 text-(--global-text-color) sm:mt-0">Bangladesh University of Engineering and Technology (BUET), Dhaka</p>
     <p class="mt-1 text-sm text-(--global-text-color-light) sm:mt-0 sm:text-base">Mar 2018 to May 2023</p>
     <p class="mt-1 text-sm font-medium text-(--global-text-color) sm:mt-0 sm:text-base">GPA 3.60 / 4.00</p>
