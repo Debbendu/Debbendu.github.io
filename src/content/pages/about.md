@@ -3,11 +3,13 @@ title: About me
 description: Debbendu Saha, first-year Ph.D. student in Environmental Engineering at NJIT, working on flood modeling, green infrastructure, and nature-based flood mitigation.
 ---
 
-I am a first-year Ph.D. student in Environmental Engineering at the **New Jersey Institute of Technology (NJIT)**, where I work as a Graduate Research Assistant and Graduate Teaching Assistant. My research focuses on **stormwater management, green infrastructure, and flood mitigation**.
+**I study floods: how water moves through rivers and cities, and how we can make it do less harm.**
 
-At NJIT, I build HEC-RAS 2D models to understand urban flooding and to test ways to reduce it. I developed a rain-on-grid flood model for Cranford Township, New Jersey, did site visits with township staff, and supported municipal flood mitigation studies with the New Jersey Office of Emergency Management. I also model rain gardens and permeable pavements in Newark, NJ, as part of the NOAA-funded _Building a Climate Ready NJ_ project.
+I am a first-year Ph.D. student in Environmental Engineering at the **New Jersey Institute of Technology (NJIT)**, working as a Graduate Research and Teaching Assistant. My work centers on flood modeling. I extract and process LiDAR data into detailed terrain, build HEC-RAS 2D models on it, and use them to test ways to reduce urban flooding, from township flood studies in Cranford, NJ, to green infrastructure in Newark.
 
-Before NJIT, my M.S. research at the **University of Oklahoma**, funded by the **U.S. Army Corps of Engineers (USACE)**, studied how nature-based solutions and upstream flow reductions could lower flood stages along the Neosho River near Miami, Oklahoma.
+For my M.S. at the **University of Oklahoma**, funded by the **U.S. Army Corps of Engineers (USACE)**, I built, calibrated, and validated a HEC-RAS 1D model of the Neosho River. Using synthetic flood hydrographs made only from streamflow data, I showed how much inflow volume must be reduced to lower flood stages near Miami, Oklahoma, for floods of different return periods.
+
+Before that, I worked at the **Institute of Water and Flood Management (IWFM), BUET**, where I learned coastal modeling. It all began with my B.Sc. in Water Resources Engineering at **BUET**, where I found my path toward working on floods and their mitigation.
 
 ## Education
 
