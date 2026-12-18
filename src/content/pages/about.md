@@ -9,7 +9,7 @@ I am a first-year Ph.D. student in Environmental Engineering at the **New Jersey
 
 For my M.S. at the **University of Oklahoma**, funded by the **U.S. Army Corps of Engineers (USACE)**, I built, calibrated, and validated a HEC-RAS 1D model of the Neosho River. Using synthetic flood hydrographs made only from streamflow data, I showed how much inflow volume must be reduced to lower flood stages near Miami, Oklahoma, for floods of different return periods.
 
-Before that, I worked at the **Institute of Water and Flood Management (IWFM), BUET**, where I learned coastal modeling. It all began with my B.Sc. in Water Resources Engineering at **BUET**, where I found my path toward working on floods and their mitigation.
+Before that, I worked as a Research Assistant at the **Institute of Water and Flood Management (IWFM), BUET**, where I learned coastal modeling. It all began with my B.Sc. in Water Resources Engineering at **BUET**, where I found my path toward working on floods and their mitigation.
 
 ## Education
 
