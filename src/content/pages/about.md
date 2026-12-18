@@ -7,7 +7,7 @@ description: Debbendu Saha, first-year Ph.D. student in Environmental Engineerin
 
 I am a first-year Ph.D. student in Environmental Engineering at the **New Jersey Institute of Technology (NJIT)**, working as a Graduate Research and Teaching Assistant. My work centers on flood modeling. I extract and process LiDAR data into detailed terrain, build HEC-RAS 2D models on it, and use them to test ways to reduce urban flooding, from township flood studies in Cranford, NJ, to green infrastructure in Newark.
 
-For my M.S. at the **University of Oklahoma**, funded by the **U.S. Army Corps of Engineers (USACE)**, I built, calibrated, and validated a HEC-RAS 1D model of the Neosho River. Using synthetic flood hydrographs made only from streamflow data, I showed how much inflow volume must be reduced to lower flood stages near Miami, Oklahoma, for floods of different return periods.
+For my M.S. at the **University of Oklahoma**, funded by the **U.S. Army Corps of Engineers (USACE)**, I built, calibrated, and validated a HEC-RAS 1D model of the Neosho River within Ottawa County in northeastern Oklahoma. Using synthetic flood hydrographs made only from streamflow data, I showed how much inflow volume must be reduced to lower flood stages near Miami, Oklahoma, for floods of different return periods.
 
 Before that, I worked as a Research Assistant at the **Institute of Water and Flood Management (IWFM), BUET**, where I learned coastal modeling. It all began with my B.Sc. in Water Resources Engineering at **BUET**, where my [thesis](/portfolio/bsc-thesis-cmip6-drought/) used CMIP6 climate data and the Reconnaissance Drought Index to project future droughts in Rajshahi Division, and where I found my path toward working on floods and their mitigation.
 
