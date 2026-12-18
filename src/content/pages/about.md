@@ -9,6 +9,53 @@ At NJIT, I build HEC-RAS 2D models to understand urban flooding and to test ways
 
 Before NJIT, I completed my **M.S. in Civil Engineering (Water Resources)** at the **University of Oklahoma** with a 4.00 GPA. My master's research was funded by the **U.S. Army Corps of Engineers (USACE)**. I studied how nature-based solutions, such as vegetation restoration and wetland storage, and upstream flow reductions could lower flood stages along the Neosho River near Miami, Oklahoma. I earned my **B.Sc. in Water Resources Engineering** from the **Bangladesh University of Engineering and Technology (BUET)**.
 
+<section class="not-prose my-6 rounded-xl border border-(--global-border-color) p-4">
+  <h2 class="text-xl font-bold text-(--global-text-color)">Technical skills</h2>
+  <div class="mt-3">
+    <p class="text-sm font-semibold text-(--global-text-color)">Hydrologic and hydraulic models</p>
+    <div class="mt-1 flex flex-wrap gap-2">
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">HEC-RAS 1D/2D</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">HEC-HMS</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">HEC-DSSVue</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">Delft3D</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">EPA SWMM</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">GSSHA</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">WMS</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">MODFLOW</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">SAC-SMA</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">DrinC</span>
+    </div>
+  </div>
+  <div class="mt-3">
+    <p class="text-sm font-semibold text-(--global-text-color)">Geospatial and remote sensing</p>
+    <div class="mt-1 flex flex-wrap gap-2">
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">ArcGIS</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">QGIS</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">ERDAS IMAGINE</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">LiDAR terrain processing</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">LiDAR Extractor</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">RayStudio</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">HDF and NetCDF data</span>
+    </div>
+  </div>
+  <div class="mt-3">
+    <p class="text-sm font-semibold text-(--global-text-color)">Programming and machine learning</p>
+    <div class="mt-1 flex flex-wrap gap-2">
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">Python (NumPy, pandas, GeoPandas)</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">R</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">MATLAB</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">scikit-learn</span>
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">PyTorch</span>
+    </div>
+  </div>
+  <div class="mt-3">
+    <p class="text-sm font-semibold text-(--global-text-color)">Research software</p>
+    <div class="mt-1 flex flex-wrap gap-2">
+      <span class="rounded-full border border-(--global-border-color) bg-(--global-bg-color) px-3 py-1 text-sm text-(--global-text-color)">Built an application to process HEC-RAS 2D simulation results</span>
+    </div>
+  </div>
+</section>
+
 <section class="not-prose my-6 rounded-xl border-l-4 border-(--global-link-color) bg-(--global-border-color)/20 p-4">
   <h2 class="text-xl font-bold text-(--global-text-color)">Working with government officials</h2>
   <p class="mt-2 text-(--global-text-color)">In the Cranford flood study, I represent the NJIT Center for Natural Resources as the Ph.D. student responsible for the hydraulic modeling. I present and discuss the flood model in meetings with the New Jersey Office of Emergency Management (NJOEM), the Cranford mayor, the police and fire departments, township officers, and engineers, and I join site visits to potential flood locations.</p>
